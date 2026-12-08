@@ -14,11 +14,15 @@ I work across backend systems, web apps, and voice agents to make language learn
 **Frontend:** React · TypeScript  
 **Real time:** LiveKit · voice experiences
 
-## Selected project
+## Selected projects
 
 ### [Quranic Shazam](https://tahachelly.com/projects/quranic-shazam/)
 
 An audio recognition app that helps identify Qur’an recitations and the verses being heard, with live listening and audio uploads. Built with React, TypeScript, FastAPI, ONNX, and Whisper.
+
+### [Qafiya · قافية](https://tahachelly.com/projects/qafiya/)
+
+An Arabic poetry workshop for composing verses, detecting classical meter and rhyme, and exploring prosodic scansion, with local AI-powered diacritization and experimental AI-assisted drafting. Built with React, TypeScript, FastAPI, PyArud, and ONNX.
 
 ## Open Source Contributions
 
