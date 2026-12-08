@@ -20,6 +20,16 @@ I work across backend systems, web apps, and voice agents to make language learn
 
 An audio recognition app that helps identify Qur’an recitations and the verses being heard, with live listening and audio uploads. Built with React, TypeScript, FastAPI, ONNX, and Whisper.
 
+## Open Source Contributions
+
+### [MotlySCL](https://github.com/motly-suana/MotlySCL)
+
+[![PR #10 merged](https://img.shields.io/badge/PR%20%2310-Merged-8957e5?style=flat-square&logo=github)](https://github.com/motly-suana/MotlySCL/pull/10)
+
+Fixed Arabic text rendering in a native Rust SoundCloud desktop client by implementing contextual letter shaping, bidirectional layout, Arabic-aware truncation, and embedded font support.
+
+**Tech:** Rust · egui · Unicode · i18n
+
 ## Find me online
 
 - Website: [tahachelly.com](https://tahachelly.com/)
